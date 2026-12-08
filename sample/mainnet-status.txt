@@ -1,7 +1,7 @@
 net        : mainnet
 address    : Gdp3AMeoEG1ULUTpxSxMC6LzcDoRk42NVRNZzEWpLaBm
 slot       : 479097123
-account    : NOT CREATED (нет аккаунта начейне)
+account    : NOT CREATED
 owner prog : -
 data bytes : 0
 balance    : 0 lamports = 0.000000 SOL
