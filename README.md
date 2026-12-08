@@ -31,7 +31,7 @@ Real mainnet read, slot `479097915`. Not a mock.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/proof.js && cd proof.js
+git clone https://github.com/Dmitriidml/proof.js && cd proof.js
 npm install
 ```
 
