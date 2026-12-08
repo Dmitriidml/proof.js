@@ -1,9 +1,0 @@
-net        : mainnet
-address    : Gdp3AMeoEG1ULUTpxSxMC6LzcDoRk42NVRNZzEWpLaBm
-slot       : 479097123
-account    : NOT CREATED (нет аккаунта начейне)
-owner prog : -
-data bytes : 0
-balance    : 0 lamports = 0.000000 SOL
-spl tokens : 1
-  - EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v  amount=0.007478 dec=6
