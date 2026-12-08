@@ -1,0 +1,27 @@
+{
+  "name": "proof.js",
+  "version": "0.1.0",
+  "description": "Read-only Solana account checker: account lifecycle, owner program, SPL balances, derived ATA addresses.",
+  "main": "proof.js",
+  "scripts": {
+    "status": "node proof.js status",
+    "tx": "node proof.js tx",
+    "program": "node proof.js program"
+  },
+  "keywords": [
+    "solana",
+    "rpc",
+    "spl-token",
+    "ata",
+    "read-only",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.98.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
